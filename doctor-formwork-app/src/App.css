@@ -1,0 +1,83 @@
+/* custom.css */
+.navbar-nav .nav-item .nav-link:hover {
+  color: black; /* Change to your desired text color on hover */
+  background-color: #f0f0f0; /* Change to your desired background color on hover */
+  /* Add any other styling you want for the hover effect */
+}
+
+
+.about-content {
+  margin-bottom: 30px; /* Bottom margin for content spacing */
+}
+
+.about-content h4 {
+  font-size: 24px; /* Font size for the headings */
+  font-weight: bold;
+  margin-bottom: 15px; /* Space between heading and text */
+}
+
+.about-content p {
+  font-size: 16px; /* Font size for paragraph */
+  line-height: 1.6;
+  margin-bottom: 15px; /* Bottom margin for spacing between paragraphs */
+}
+
+/* Speciality Section Image */
+.about-image {
+  text-align: center; /* Center the image */
+  margin-top: 30px;
+}
+
+.about-image img {
+  max-width: 100%; /* Ensures image is responsive */
+  height: auto; /* Maintain aspect ratio */
+  border-radius: 8px; /* Optional: rounded corners for image */
+}
+
+.custom-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030; /* Make sure it's above other content */
+  padding: 0 15px;
+}
+
+body {
+  padding-top: 70px; /* Add some top padding to prevent content from being hidden under the navbar */
+}
+
+.carousel-container {
+  position: relative;
+  width: 100%;
+  height: 73.5vh;
+  overflow: hidden;
+}
+
+.slider-image {
+  object-fit: cover;
+  width: 100%;
+  height: 100vh;
+}
+
+.content-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 10;
+}
+
+.content-overlay h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.content-overlay p {
+  font-size: 1.5rem;
+}
+
+
+
